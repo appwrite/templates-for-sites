@@ -20,7 +20,7 @@ cd templates-for-sites/jaspr/starter
 
 ### Prerequisites
 
-- [Dart SDK](https://dart.dev/get-dart) 3.10 or later (also included with Flutter)
+- [Dart SDK](https://dart.dev/get-dart) 3.10 to 3.12, the version Appwrite Sites builds with (Flutter 3.44 includes Dart 3.12)
 - The Jaspr CLI, installed with `dart pub global activate jaspr_cli`
 
 ---
