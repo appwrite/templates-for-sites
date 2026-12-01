@@ -4,7 +4,8 @@ publish_to: none
 version: 0.0.1
 
 environment:
-  sdk: ^3.10.0
+  # Appwrite Sites builds Jaspr on Flutter 3.44 (Dart 3.12), so resolve for that SDK
+  sdk: ">=3.10.0 <3.13.0"
 
 dependencies:
   dart_appwrite: ^29.0.0
