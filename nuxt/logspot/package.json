@@ -16,11 +16,15 @@
   "resolutions": {
     "@nuxtjs/mdc": "^0.22.2",
     "postcss-selector-parser": "^7.1.7",
-    "unhead": "^3.4.3"
+    "unhead": "^3.4.3",
+    "**/readdir-glob/minimatch": "^11.0.10"
   },
   "overrides": {
     "@nuxtjs/mdc": "^0.22.2",
     "postcss-selector-parser": "^7.1.7",
-    "unhead": "^3.4.3"
+    "unhead": "^3.4.3",
+    "readdir-glob": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
