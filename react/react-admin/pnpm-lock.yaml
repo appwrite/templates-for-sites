@@ -33,8 +33,8 @@ importers:
         specifier: ^6.1.0
         version: 6.1.0
       faker:
-        specifier: ~5.4.0
-        version: 5.4.0
+        specifier: ~5.5.0
+        version: 5.5.3
       inflection:
         specifier: ^3.0.0
         version: 3.0.2
@@ -79,8 +79,8 @@ importers:
         version: 7.18.7(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     devDependencies:
       '@types/faker':
-        specifier: ~5.1.7
-        version: 5.1.7
+        specifier: ~5.5.0
+        version: 5.5.9
       '@types/node':
         specifier: ^20.10.7
         version: 20.19.43
@@ -1049,8 +1049,8 @@ packages:
   '@types/estree@1.0.11':
     resolution: {integrity: sha512-YBdNe5JcjYR0sPhJW1QIeRCmI11YhYvaRuGCs9+WCeTTb+Yhb2BE2XMe5/wAqF10FK5g3+q1PDhQABfT7aX0gg==}
 
-  '@types/faker@5.1.7':
-    resolution: {integrity: sha512-ByseCEyhb+64fapaFR/yASUfAU+Ia4LpCnHhoNMQJFSIBvbtFoEZQB0elwrSF/idpKL5OZvmZhCCukGV8Zi22w==}
+  '@types/faker@5.5.9':
+    resolution: {integrity: sha512-uCx6mP3UY5SIO14XlspxsGjgaemrxpssJI0Ol+GfhxtcKpv9pgRZYsS4eeKeHVLje6Qtc8lGszuBI461+gVZBA==}
 
   '@types/node@20.19.43':
     resolution: {integrity: sha512-6oYBAi5ikg4Pl+kGsoYtawUMBT2zZMCvPNF7pVLnHZfd1zf38DRiWn/gT01RYCdUqkv7Fhr+C9ot4/tb+2sVvA==}
@@ -1297,8 +1297,8 @@ packages:
   eventemitter3@5.0.4:
     resolution: {integrity: sha512-mlsTRyGaPBjPedk6Bvw+aqbsXDtoAyAzm5MO7JgU+yVRyMQ5O8bD4Kcci7BS85f93veegeCPkL8R4GLClnjLFw==}
 
-  faker@5.4.0:
-    resolution: {integrity: sha512-Y9n/Ky/xZx/Bj8DePvXspUYRtHl/rGQytoIT5LaxmNwSe3wWyOeOXb3lT6Dpipq240PVpeFaGKzScz/5fvff2g==}
+  faker@5.5.3:
+    resolution: {integrity: sha512-wLTv2a28wjUyWkbnX7u/ABZBkUkIF2fCd73V6P2oFqEGEktDfzWx4UxrSqtPRw0xPRAcjeAOIiJWqZm3pP4u3g==}
 
   fast-equals@5.4.7:
     resolution: {integrity: sha512-32wX5YDaEU+ItZrNqUCbvD4SlZmM4PDlMFy6Wr0KHKTuz3eU3Ux2+ywBmk6YxCSBVqjOT0GMnoiFhaVEGJhmCA==}
@@ -2736,7 +2736,7 @@ snapshots:
 
   '@types/estree@1.0.11': {}
 
-  '@types/faker@5.1.7': {}
+  '@types/faker@5.5.9': {}
 
   '@types/node@20.19.43':
     dependencies:
@@ -3020,7 +3020,7 @@ snapshots:
 
   eventemitter3@5.0.4: {}
 
-  faker@5.4.0: {}
+  faker@5.5.3: {}
 
   fast-equals@5.4.7: {}
 

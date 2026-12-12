@@ -14,13 +14,13 @@
     "nuxt": "^4.6.3"
   },
   "resolutions": {
-    "@nuxtjs/mdc": "^0.22.2",
+    "@nuxtjs/mdc": "^0.23.0",
     "postcss-selector-parser": "^7.1.7",
     "unhead": "^3.4.3",
     "**/readdir-glob/minimatch": "^11.0.10"
   },
   "overrides": {
-    "@nuxtjs/mdc": "^0.22.2",
+    "@nuxtjs/mdc": "^0.23.0",
     "postcss-selector-parser": "^7.1.7",
     "unhead": "^3.4.3",
     "readdir-glob": {
