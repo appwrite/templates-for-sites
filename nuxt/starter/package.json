@@ -16,6 +16,10 @@
   },
   "overrides": {
     "minimatch@^10.0.0": "^11.0.10",
-    "tar": "^8.1.9"
+    "@vercel/nft": {
+      "@mapbox/node-pre-gyp": {
+        "tar": "^8.1.9"
+      }
+    }
   }
 }
