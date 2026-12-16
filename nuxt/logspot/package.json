@@ -18,7 +18,7 @@
     "postcss-selector-parser": "^7.1.7",
     "unhead": "^3.4.3",
     "**/readdir-glob/minimatch": "^11.0.10",
-    "tar": "^8.1.9"
+    "**/@vercel/nft/@mapbox/node-pre-gyp/tar": "^8.1.9"
   },
   "overrides": {
     "@nuxtjs/mdc": "^0.22.2",
@@ -27,6 +27,10 @@
     "readdir-glob": {
       "minimatch": "^11.0.10"
     },
-    "tar": "^8.1.9"
+    "@vercel/nft": {
+      "@mapbox/node-pre-gyp": {
+        "tar": "^8.1.9"
+      }
+    }
   }
 }
