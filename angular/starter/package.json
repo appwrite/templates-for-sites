@@ -47,6 +47,9 @@
     "css-what": "^8.1.0",
     "@angular/cli": {
       "tar": "^8.1.9"
+    },
+    "@angular/build": {
+      "beasties": "^0.5.7"
     }
   }
 }
