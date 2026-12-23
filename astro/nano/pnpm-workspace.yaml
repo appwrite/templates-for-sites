@@ -1,3 +1,4 @@
 overrides:
   "@tailwindcss/typography>postcss-selector-parser": ^7.1.6
   css-what: ^8.1.0
+  "domutils@^3.0.1": ^4.1.2
